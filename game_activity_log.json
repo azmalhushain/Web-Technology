@@ -1,0 +1,4483 @@
+[
+  {
+    "type": "app_start",
+    "time": "2025-11-16T15:51:27.159246",
+    "developers": [
+      "AJMAL BIN AJMAL",
+      "VINCENT MAKA"
+    ]
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-16T15:51:41.867520",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-16T15:51:41.885141"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-16T15:51:42.222230"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-16T15:51:43.170805"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-16T15:51:43.462033"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-16T15:51:44.020415"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-16T15:51:44.307617"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-16T15:51:44.356070",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "O",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-16T15:51:41.885141"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-16T15:51:42.222230"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-16T15:51:43.170805"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-16T15:51:43.462033"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-16T15:51:44.020415"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-16T15:51:44.307617"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-16T15:51:41.867115",
+      "ended_at": "2025-11-16T15:51:44.355686"
+    }
+  },
+  {
+    "type": "next_round",
+    "time": "2025-11-16T15:51:46.675224",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-16T15:51:48.160876",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-16T15:51:48.174518"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-16T15:51:48.622024"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-16T15:51:49.919714"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-16T15:51:50.206440"
+    }
+  },
+  {
+    "type": "next_round",
+    "time": "2025-11-16T15:51:54.536360",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-16T15:51:55.762547",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-16T15:51:55.775266"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-16T15:51:56.107802"
+    }
+  },
+  {
+    "type": "reset_match",
+    "time": "2025-11-16T15:51:59.523672"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-16T15:52:00.261343",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-16T15:52:00.274521"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-16T15:52:00.688914"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-16T15:52:08.007480"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-16T15:52:08.307602"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-16T15:52:09.270514"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-16T15:52:09.553403"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-16T15:52:11.576454"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-16T15:52:11.859218"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-16T15:52:11.876998",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "O",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-16T15:52:00.274521"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-16T15:52:00.688914"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-16T15:52:08.007480"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-16T15:52:08.307602"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-16T15:52:09.270514"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-16T15:52:09.553403"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-16T15:52:11.576454"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-16T15:52:11.859218"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-16T15:52:00.261330",
+      "ended_at": "2025-11-16T15:52:11.876989"
+    }
+  },
+  {
+    "type": "next_round",
+    "time": "2025-11-16T15:52:18.162659",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-16T15:52:19.160432",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-16T15:52:19.174144"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-16T15:52:19.590331"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-16T15:52:20.217379"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-16T15:52:20.505074"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-16T15:52:21.649930"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-16T15:52:21.922908"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-16T15:52:23.128574"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-16T15:52:23.404830"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-16T15:52:24.385866"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-16T15:52:24.413256",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-16T15:52:19.174144"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-16T15:52:19.590331"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-16T15:52:20.217379"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-16T15:52:20.505074"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-16T15:52:21.649930"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-16T15:52:21.922908"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-16T15:52:23.128574"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-16T15:52:23.404830"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-16T15:52:24.385866"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-16T15:52:19.160419",
+      "ended_at": "2025-11-16T15:52:24.413248"
+    }
+  },
+  {
+    "type": "app_start",
+    "time": "2025-11-17T04:30:51.950405",
+    "developers": [
+      "AJMAL BIN AJMAL",
+      "VINCENT MAKA"
+    ]
+  },
+  {
+    "type": "match_start",
+    "mode": "AI",
+    "difficulty": "Hard",
+    "players": [
+      "Player 1",
+      "Computer"
+    ],
+    "time": "2025-11-17T04:31:04.869874"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T04:31:05.414252",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T04:31:05.433965"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T04:31:05.904241"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T04:31:06.468548"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T04:31:06.767468"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T04:31:07.865006"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T04:31:08.155443"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T04:31:08.775605"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T04:31:09.060931"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T04:31:11.726837"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T04:31:11.809036",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T04:31:05.433965"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T04:31:05.904241"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T04:31:06.468548"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T04:31:06.767468"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T04:31:07.865006"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T04:31:08.155443"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T04:31:08.775605"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T04:31:09.060931"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T04:31:11.726837"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T04:31:05.413923",
+      "ended_at": "2025-11-17T04:31:11.807981"
+    }
+  },
+  {
+    "type": "app_start",
+    "time": "2025-11-17T04:32:10.365339",
+    "developers": [
+      "AJMAL BIN AJMAL",
+      "VINCENT MAKA"
+    ]
+  },
+  {
+    "type": "match_start",
+    "mode": "AI",
+    "difficulty": "Hard",
+    "players": [
+      "Player 1",
+      "Computer"
+    ],
+    "time": "2025-11-17T04:32:16.920057"
+  },
+  {
+    "type": "app_start",
+    "time": "2025-11-17T04:45:32.869249",
+    "developers": [
+      "AJMAL BIN AJMAL",
+      "VINCENT MAKA"
+    ]
+  },
+  {
+    "type": "app_start",
+    "time": "2025-11-17T05:05:47.707007",
+    "developers": [
+      "AJMAL BIN AJMAL",
+      "VINCENT MAKA"
+    ]
+  },
+  {
+    "type": "match_start",
+    "mode": "AI",
+    "difficulty": "Hard",
+    "players": [
+      "Player 1",
+      "Computer"
+    ],
+    "time": "2025-11-17T05:05:51.659288"
+  },
+  {
+    "type": "match_start",
+    "mode": "AI",
+    "difficulty": "Medium",
+    "players": [
+      "Player 1",
+      "Computer"
+    ],
+    "time": "2025-11-17T05:06:00.980281"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:06:08.844927",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:06:08.880245"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:06:09.208024"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:06:09.393797"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:06:09.674765"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:06:09.947103"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:06:10.238064"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:06:10.320622",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "O",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:06:08.880245"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:06:09.208024"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:06:09.393797"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:06:09.674765"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:06:09.947103"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:06:10.238064"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Medium",
+      "started_at": "2025-11-17T05:06:08.844435",
+      "ended_at": "2025-11-17T05:06:10.320270"
+    }
+  },
+  {
+    "type": "next_round",
+    "time": "2025-11-17T05:06:13.548177",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "app_start",
+    "time": "2025-11-17T05:26:49.633208",
+    "developers": [
+      "AJMAL BIN AJMAL",
+      "VINCENT MAKA"
+    ]
+  },
+  {
+    "type": "match_start",
+    "mode": "AI",
+    "difficulty": "Hard",
+    "players": [
+      "Player 1",
+      "Computer"
+    ],
+    "time": "2025-11-17T05:27:11.148874"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:27:12.768323",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:27:12.801395"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:27:13.224760"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:27:17.654901"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:27:17.952627"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:27:19.394123"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:27:19.698979"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:27:21.169357"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:27:21.451792"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:27:22.987559"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:27:23.065797",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:27:12.801395"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:27:13.224760"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:27:17.654901"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:27:17.952627"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:27:19.394123"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:27:19.698979"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:27:21.169357"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:27:21.451792"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:27:22.987559"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:27:12.767912",
+      "ended_at": "2025-11-17T05:27:23.065347"
+    }
+  },
+  {
+    "type": "app_start",
+    "time": "2025-11-17T05:27:34.027889",
+    "developers": [
+      "AJMAL BIN AJMAL",
+      "VINCENT MAKA"
+    ]
+  },
+  {
+    "type": "match_start",
+    "mode": "PVP",
+    "difficulty": "Hard",
+    "players": [
+      "Player 1",
+      "Computer"
+    ],
+    "time": "2025-11-17T05:27:41.670405"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:27:42.686460",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:27:42.720432"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:27:45.802072"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:27:47.349064"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:27:49.239170"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:27:50.663851"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:27:55.787388"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:27:57.178683"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:27:59.283277"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:28:00.920225"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:28:00.980002",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:27:42.720432"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:27:45.802072"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:27:47.349064"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:27:49.239170"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:27:50.663851"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:27:55.787388"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:27:57.178683"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:27:59.283277"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:28:00.920225"
+        }
+      ],
+      "mode": "PVP",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:27:42.685782",
+      "ended_at": "2025-11-17T05:28:00.979509"
+    }
+  },
+  {
+    "type": "reset_match",
+    "time": "2025-11-17T05:28:03.659425"
+  },
+  {
+    "type": "match_start",
+    "mode": "AI",
+    "difficulty": "Hard",
+    "players": [
+      "Player 1",
+      "Computer"
+    ],
+    "time": "2025-11-17T05:28:11.628809"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:28:12.790848",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:28:12.816957"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:28:13.231325"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:28:14.714330"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:28:15.011671"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:28:16.388235"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:28:16.683949"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:28:17.853835"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:28:18.148628"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:28:19.780003"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:28:19.847929",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:28:12.816957"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:28:13.231325"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:28:14.714330"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:28:15.011671"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:28:16.388235"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:28:16.683949"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:28:17.853835"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:28:18.148628"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:28:19.780003"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:28:12.790828",
+      "ended_at": "2025-11-17T05:28:19.847918"
+    }
+  },
+  {
+    "type": "reset_match",
+    "time": "2025-11-17T05:28:24.942731"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:28:26.270115",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:28:26.296248"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:28:26.811285"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:28:28.514475"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:28:28.853981"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:28:30.487244"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:28:30.783263"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:28:33.489266"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:28:33.782641"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:28:35.514159"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:28:35.545845",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:28:26.296248"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:28:26.811285"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:28:28.514475"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:28:28.853981"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:28:30.487244"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:28:30.783263"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:28:33.489266"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:28:33.782641"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:28:35.514159"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:28:26.270098",
+      "ended_at": "2025-11-17T05:28:35.545828"
+    }
+  },
+  {
+    "type": "reset_match",
+    "time": "2025-11-17T05:28:40.083881"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:28:43.197548",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:28:43.229698"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:28:43.802639"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:28:56.270189"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:28:56.570481"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:28:58.647442"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:28:58.952327"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:29:00.501846"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:29:00.803451"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:29:00.863059",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "O",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:28:43.229698"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:28:43.802639"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:28:56.270189"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:28:56.570481"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:28:58.647442"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:28:58.952327"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:29:00.501846"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:29:00.803451"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:28:43.197536",
+      "ended_at": "2025-11-17T05:29:00.863046"
+    }
+  },
+  {
+    "type": "reset_match",
+    "time": "2025-11-17T05:29:04.870991"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:29:06.288032",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:29:06.316486"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:29:06.773814"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:29:09.283111"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:29:09.584314"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:29:11.128526"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:29:11.417906"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:29:13.283700"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:29:13.573884"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:29:15.402066"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:29:15.421443",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:29:06.316486"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:29:06.773814"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:29:09.283111"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:29:09.584314"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:29:11.128526"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:29:11.417906"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:29:13.283700"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:29:13.573884"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:29:15.402066"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:29:06.288010",
+      "ended_at": "2025-11-17T05:29:15.421433"
+    }
+  },
+  {
+    "type": "reset_match",
+    "time": "2025-11-17T05:29:17.513258"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:29:20.424053",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:29:20.456999"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:29:21.018255"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:29:22.548267"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:29:22.871157"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:29:24.241617"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:29:24.541375"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:29:26.408306"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:29:26.706241"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:29:28.067403"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:29:28.103265",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:29:20.456999"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:29:21.018255"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:29:22.548267"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:29:22.871157"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:29:24.241617"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:29:24.541375"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:29:26.408306"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:29:26.706241"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:29:28.067403"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:29:20.424035",
+      "ended_at": "2025-11-17T05:29:28.103256"
+    }
+  },
+  {
+    "type": "reset_match",
+    "time": "2025-11-17T05:29:29.859082"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:29:31.425028",
+    "players": [
+      "Player 1",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:29:31.450925"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:29:31.905301"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:29:35.172249"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:29:35.469163"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:29:36.929542"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:29:37.230412"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:29:38.775403"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:29:39.072301"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "Player 1",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:29:40.371938"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:29:40.397399",
+      "players": [
+        "Player 1",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:29:31.450925"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:29:31.905301"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:29:35.172249"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:29:35.469163"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:29:36.929542"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:29:37.230412"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:29:38.775403"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:29:39.072301"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "Player 1",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:29:40.371938"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:29:31.425016",
+      "ended_at": "2025-11-17T05:29:40.397382"
+    }
+  },
+  {
+    "type": "app_start",
+    "time": "2025-11-17T05:30:54.039718",
+    "developers": [
+      "AJMAL BIN AJMAL",
+      "VINCENT MAKA"
+    ]
+  },
+  {
+    "type": "match_start",
+    "mode": "AI",
+    "difficulty": "Hard",
+    "players": [
+      "AJMAL AZAD",
+      "Computer"
+    ],
+    "time": "2025-11-17T05:31:09.120179"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:31:11.969029",
+    "players": [
+      "AJMAL AZAD",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "AJMAL AZAD",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:31:12.001980"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:31:12.527407"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "AJMAL AZAD",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:31:12.599096"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:31:12.903310"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "AJMAL AZAD",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:31:13.562247"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:31:13.848378"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "AJMAL AZAD",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:31:14.309657"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:31:14.589588"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:31:14.697514",
+      "players": [
+        "AJMAL AZAD",
+        "Computer"
+      ],
+      "winner": "O",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "AJMAL AZAD",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:31:12.001980"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:31:12.527407"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "AJMAL AZAD",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:31:12.599096"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:31:12.903310"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "AJMAL AZAD",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:31:13.562247"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:31:13.848378"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "AJMAL AZAD",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:31:14.309657"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:31:14.589588"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:31:11.968730",
+      "ended_at": "2025-11-17T05:31:14.697211"
+    }
+  },
+  {
+    "type": "match_start",
+    "mode": "AI",
+    "difficulty": "Easy",
+    "players": [
+      "AJMAL AZAD",
+      "Computer"
+    ],
+    "time": "2025-11-17T05:31:22.194944"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:31:23.239515",
+    "players": [
+      "AJMAL AZAD",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "AJMAL AZAD",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:31:23.277009"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:31:23.611838"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "AJMAL AZAD",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:31:23.871622"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:31:24.156309"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "AJMAL AZAD",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:31:24.500821"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:31:24.626981",
+      "players": [
+        "AJMAL AZAD",
+        "Computer"
+      ],
+      "winner": "X",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "AJMAL AZAD",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:31:23.277009"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:31:23.611838"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "AJMAL AZAD",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:31:23.871622"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:31:24.156309"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "AJMAL AZAD",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:31:24.500821"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Easy",
+      "started_at": "2025-11-17T05:31:23.239493",
+      "ended_at": "2025-11-17T05:31:24.626970"
+    }
+  },
+  {
+    "type": "next_round",
+    "time": "2025-11-17T05:31:32.031243",
+    "players": [
+      "AJMAL AZAD",
+      "Computer"
+    ]
+  },
+  {
+    "type": "app_start",
+    "time": "2025-11-17T05:33:47.070525",
+    "developers": [
+      "AJMAL BIN AJMAL",
+      "VINCENT MAKA"
+    ]
+  },
+  {
+    "type": "match_start",
+    "mode": "AI",
+    "difficulty": "Hard",
+    "players": [
+      "AZMAL",
+      "Computer"
+    ],
+    "time": "2025-11-17T05:34:06.525313"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:34:07.726074",
+    "players": [
+      "AZMAL",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "AZMAL",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:34:07.769586"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:34:08.184982"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "AZMAL",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:34:09.367099"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:34:09.681113"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "AZMAL",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:34:13.503664"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:34:13.808230"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:34:13.867446",
+      "players": [
+        "AZMAL",
+        "Computer"
+      ],
+      "winner": "O",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "AZMAL",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:34:07.769586"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:34:08.184982"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "AZMAL",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:34:09.367099"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:34:09.681113"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "AZMAL",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:34:13.503664"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:34:13.808230"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:34:07.725458",
+      "ended_at": "2025-11-17T05:34:13.866389"
+    }
+  },
+  {
+    "type": "reset_match",
+    "time": "2025-11-17T05:34:31.404688"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:34:33.972734",
+    "players": [
+      "AZMAL",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "AZMAL",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:34:34.012743"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:34:34.403261"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "AZMAL",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:34:37.760642"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:34:38.064936"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "AZMAL",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:34:40.257035"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:34:40.554669"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "AZMAL",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:34:43.413902"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:34:43.725348"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "AZMAL",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:34:46.083182"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:34:46.168151",
+      "players": [
+        "AZMAL",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "AZMAL",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:34:34.012743"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:34:34.403261"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "AZMAL",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:34:37.760642"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:34:38.064936"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "AZMAL",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:34:40.257035"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:34:40.554669"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "AZMAL",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:34:43.413902"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:34:43.725348"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "AZMAL",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:34:46.083182"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Hard",
+      "started_at": "2025-11-17T05:34:33.972694",
+      "ended_at": "2025-11-17T05:34:46.168136"
+    }
+  },
+  {
+    "type": "match_start",
+    "mode": "AI",
+    "difficulty": "Medium",
+    "players": [
+      "MAKA",
+      "Computer"
+    ],
+    "time": "2025-11-17T05:35:10.689588"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:35:14.086099",
+    "players": [
+      "MAKA",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:35:14.128812"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:35:14.420709"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:35:16.363532"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:35:16.678560"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:35:18.955606"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:35:19.253136"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:35:22.468369"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:35:22.494362",
+      "players": [
+        "MAKA",
+        "Computer"
+      ],
+      "winner": "X",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:35:14.128812"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:35:14.420709"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:35:16.363532"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:35:16.678560"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:35:18.955606"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:35:19.253136"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:35:22.468369"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Medium",
+      "started_at": "2025-11-17T05:35:14.086075",
+      "ended_at": "2025-11-17T05:35:22.494353"
+    }
+  },
+  {
+    "type": "next_round",
+    "time": "2025-11-17T05:35:33.274228",
+    "players": [
+      "MAKA",
+      "Computer"
+    ]
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:35:35.439391",
+    "players": [
+      "MAKA",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:35:35.476395"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:35:35.779054"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:36:16.291445"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:36:16.595466"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:36:18.931241"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:36:19.233004"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:36:21.102053"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:36:21.153307",
+      "players": [
+        "MAKA",
+        "Computer"
+      ],
+      "winner": "X",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:35:35.476395"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:35:35.779054"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:36:16.291445"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:36:16.595466"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:36:18.931241"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:36:19.233004"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:36:21.102053"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Medium",
+      "started_at": "2025-11-17T05:35:35.439376",
+      "ended_at": "2025-11-17T05:36:21.153296"
+    }
+  },
+  {
+    "type": "reset_match",
+    "time": "2025-11-17T05:36:56.032746"
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:37:00.892979",
+    "players": [
+      "MAKA",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:37:00.934479"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:37:01.233143"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:37:05.376467"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:37:05.674587"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:37:10.874848"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:37:11.179954"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:37:26.934623"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:37:27.250180"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:37:32.423261"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:37:32.484865",
+      "players": [
+        "MAKA",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:37:00.934479"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:37:01.233143"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:37:05.376467"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:37:05.674587"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:37:10.874848"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:37:11.179954"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:37:26.934623"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:37:27.250180"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:37:32.423261"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Medium",
+      "started_at": "2025-11-17T05:37:00.892952",
+      "ended_at": "2025-11-17T05:37:32.484847"
+    }
+  },
+  {
+    "type": "next_round",
+    "time": "2025-11-17T05:37:37.246383",
+    "players": [
+      "MAKA",
+      "Computer"
+    ]
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:37:38.607627",
+    "players": [
+      "MAKA",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:37:38.653770"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:37:38.954551"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:37:41.471364"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:37:41.783833"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:37:44.294792"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:37:44.599298"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:37:48.022624"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:37:48.330418"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:38:01.136733"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:38:01.171748",
+      "players": [
+        "MAKA",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:37:38.653770"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:37:38.954551"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:37:41.471364"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:37:41.783833"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:37:44.294792"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:37:44.599298"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:37:48.022624"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:37:48.330418"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:38:01.136733"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Medium",
+      "started_at": "2025-11-17T05:37:38.607606",
+      "ended_at": "2025-11-17T05:38:01.171739"
+    }
+  },
+  {
+    "type": "next_round",
+    "time": "2025-11-17T05:38:05.720286",
+    "players": [
+      "MAKA",
+      "Computer"
+    ]
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:38:07.270865",
+    "players": [
+      "MAKA",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:38:07.310628"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:38:07.613845"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:38:11.665617"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:38:11.956696"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:38:16.146709"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:38:16.448783"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:38:18.160891"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:38:18.467524"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:38:18.524357",
+      "players": [
+        "MAKA",
+        "Computer"
+      ],
+      "winner": "O",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:38:07.310628"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:38:07.613845"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:38:11.665617"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:38:11.956696"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:38:16.146709"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:38:16.448783"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:38:18.160891"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:38:18.467524"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Medium",
+      "started_at": "2025-11-17T05:38:07.270847",
+      "ended_at": "2025-11-17T05:38:18.524348"
+    }
+  },
+  {
+    "type": "next_round",
+    "time": "2025-11-17T05:38:26.229579",
+    "players": [
+      "MAKA",
+      "Computer"
+    ]
+  },
+  {
+    "type": "match_started_by_first_move",
+    "time": "2025-11-17T05:38:27.776923",
+    "players": [
+      "MAKA",
+      "Computer"
+    ]
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 1,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 0,
+      "c": 2,
+      "ts": "2025-11-17T05:38:27.814611"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 2,
+      "mark": "O",
+      "player": "Computer",
+      "r": 1,
+      "c": 2,
+      "ts": "2025-11-17T05:38:28.098508"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 3,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 1,
+      "ts": "2025-11-17T05:38:30.505369"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 4,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 0,
+      "ts": "2025-11-17T05:38:30.812447"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 5,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 2,
+      "c": 1,
+      "ts": "2025-11-17T05:38:35.359947"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 6,
+      "mark": "O",
+      "player": "Computer",
+      "r": 0,
+      "c": 1,
+      "ts": "2025-11-17T05:38:35.654329"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 7,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 0,
+      "c": 0,
+      "ts": "2025-11-17T05:38:37.859796"
+    }
+  },
+  {
+    "type": "ai_move",
+    "detail": {
+      "index": 8,
+      "mark": "O",
+      "player": "Computer",
+      "r": 2,
+      "c": 2,
+      "ts": "2025-11-17T05:38:38.155336"
+    }
+  },
+  {
+    "type": "move",
+    "detail": {
+      "index": 9,
+      "mark": "X",
+      "player": "MAKA",
+      "r": 1,
+      "c": 0,
+      "ts": "2025-11-17T05:38:44.926761"
+    }
+  },
+  {
+    "type": "game_end",
+    "result": {
+      "timestamp": "2025-11-17T05:38:44.957567",
+      "players": [
+        "MAKA",
+        "Computer"
+      ],
+      "winner": "Draw",
+      "moves": [
+        {
+          "index": 1,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 0,
+          "c": 2,
+          "ts": "2025-11-17T05:38:27.814611"
+        },
+        {
+          "index": 2,
+          "mark": "O",
+          "player": "Computer",
+          "r": 1,
+          "c": 2,
+          "ts": "2025-11-17T05:38:28.098508"
+        },
+        {
+          "index": 3,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 1,
+          "ts": "2025-11-17T05:38:30.505369"
+        },
+        {
+          "index": 4,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 0,
+          "ts": "2025-11-17T05:38:30.812447"
+        },
+        {
+          "index": 5,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 2,
+          "c": 1,
+          "ts": "2025-11-17T05:38:35.359947"
+        },
+        {
+          "index": 6,
+          "mark": "O",
+          "player": "Computer",
+          "r": 0,
+          "c": 1,
+          "ts": "2025-11-17T05:38:35.654329"
+        },
+        {
+          "index": 7,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 0,
+          "c": 0,
+          "ts": "2025-11-17T05:38:37.859796"
+        },
+        {
+          "index": 8,
+          "mark": "O",
+          "player": "Computer",
+          "r": 2,
+          "c": 2,
+          "ts": "2025-11-17T05:38:38.155336"
+        },
+        {
+          "index": 9,
+          "mark": "X",
+          "player": "MAKA",
+          "r": 1,
+          "c": 0,
+          "ts": "2025-11-17T05:38:44.926761"
+        }
+      ],
+      "mode": "AI",
+      "difficulty": "Medium",
+      "started_at": "2025-11-17T05:38:27.776884",
+      "ended_at": "2025-11-17T05:38:44.957558"
+    }
+  }
+]

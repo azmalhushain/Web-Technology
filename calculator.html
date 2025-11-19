@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Calculator</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="#">
+        <script>
+            var res="";
+            function display(value){
+                res=res+value;
+                document.getElementById("result").value=res;
+            }
+            function calculate(){
+                var x=eval(res);
+                document.getElementById("result").value=x;
+            }
+            function clr(){
+                res="";
+                document.getElementById("result").value=res;
+            }
+            window.onload=function(){
+                var buttons=document.querySelectorAll("button");
+                for(var i=0;i<buttons.length;i++){
+                    buttons[i].addEventListener("click",function(){
+                        var value=this.getAttribute("id");
+                        if(value=="="){
+                            calculate();
+                        }
+                        else if(value=="C"){
+                            clr();
+                        }
+                        else{
+                            display(value);
+                        }
+                    });
+                }
+            }
+        </script>
+        <style>
+            table,th,td{
+                border-collapse: collapse;
+                text-align: center;
+                padding: 10px;
+                font-size: 20px;
+            }
+            button{
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+                font-weight: bold;
+                cursor: pointer;
+            }
+            #result{
+                width: 100%;
+                height: 50px;
+                font-size: 30px;
+                text-align: right;
+            }
+        </style>
+    </head>
+    <table align="center" border="1">
+        <h1> Simple Calculator</h1>
+        <tr>
+            <th colspan="6"><input type="text" id="result"></th>
+        </tr>
+        <tr>
+            <td>
+                <td><button id="c">C</button></td>
+                <td><button id="+">+</button></td>
+                <td><button id="-">-</button></td>
+                <td><button id="*">*</button></td>
+                <td><button id="/">/</button></td>
+            </td>
+            <tr>
+                <td>
+                    <td><button id="9">9</button></td>
+                    <td><button id="8">8</button></td>
+                    <td><button id="7">7</button></td>
+                    <td><button id="6">6</button></td>
+                    <td rowspan="3"><button id="=">=</button></td>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <td><button id="5">5</button></td>
+                    <td><button id="4">4</button></td>
+                    <td><button id="3">3</button></td>
+                    <td><button id="2">2</button></td>
+                </td>
+        </tr>
+        <tr>
+            <td>
+                <td><button id="1">1</button></td>
+                <td colspan="3"><button id="0">0</button></td>
+            </td>
+        </tr>
+    </table>
+</html>

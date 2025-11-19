@@ -1,0 +1,40 @@
+<html>
+<head>
+<script language="javascript">
+function changeColor(x)
+		{
+		//let a = True;
+//		alert("red color background is being set");
+//		  a=confirm("do you want to set the red background");
+//		alert(a);
+		//if (a) {
+//		document.bgColor=x;
+		//}
+		let a=prompt("Please enter your Name","Ram Kumar");
+		document.getElementById("fname").value=a;
+}
+function changeColor2()
+{
+		var color1;
+		colorx=document.getElementById("color1").value;
+		document.bgColor=colorx;
+}
+</script>
+</head>
+<body>
+
+
+<pre>
+<div id="div1">
+	First Name <input type="text" id="fname" name="fname">
+	change background color<input type=color id=color1 name=color1>
+</div>
+
+
+<div id="div2">
+	<input type=button value="Red Background" onClick="changeColor('red');">
+	<input type=button value="Change Background" onClick="changeColor2();">
+</div>
+</pre>
+</body>
+</html>

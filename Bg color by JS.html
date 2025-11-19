@@ -1,0 +1,24 @@
+<html>
+<head>
+    <script type="text/javascript">
+        function changecolor(x) {
+            document.bgColor = "x";
+        }
+        function changecolor2()
+        {
+            x=document.getElementById("color1").value;
+            alert(x);
+            document.bgColor=x;
+            x=confirm("Do you want to change background color to?");
+        }
+        x=prompt("Enter color name. Or schoose from color picker");
+    </script>
+    <title>Background Color Change</title>
+</head>
+<body>
+    <h1>Click the button to change background color</h1>
+    <input type="color" id="color1"  name="color1">
+    <input type="button" value="Change Color" onclick="changecolor2()">
+    <br><br>
+</body>
+</html>
